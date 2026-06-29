@@ -17,7 +17,7 @@ use Yupay\Yupay;
 use Yupay\Exceptions\YupayException;
 
 $yupay = new Yupay(getenv('YUPAY_API_KEY'), [
-    'base_url' => 'https://app.yupay.id/api/v1', // your Yupay instance
+    'base_url' => 'https://yupay.id/api/v1', // your Yupay instance
 ]);
 
 try {
