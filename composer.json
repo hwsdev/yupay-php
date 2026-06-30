@@ -3,6 +3,12 @@
     "description": "Official PHP SDK for the Yupay merchant API (charges, refunds, balance, webhooks).",
     "type": "library",
     "license": "MIT",
+    "homepage": "https://github.com/hwsdev/yupay-php",
+    "support": {
+        "issues": "https://github.com/hwsdev/yupay-php/issues",
+        "docs": "https://yupay.id/docs",
+        "source": "https://yupay.id"
+    },
     "keywords": ["yupay", "payment", "api", "sdk", "indonesia", "qris"],
     "require": {
         "php": ">=8.1",

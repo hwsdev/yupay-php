@@ -9,7 +9,7 @@ use Yupay\Exceptions\YupayException;
  *
  * Zero dependencies — uses ext-curl directly.
  *
- *   $yupay  = new Yupay('yp_live_xxx', ['base_url' => 'https://app.yupay.id/api/v1']);
+ *   $yupay  = new Yupay('yp_live_xxx', ['base_url' => 'https://yupay.id/api/v1']);
  *   $charge = $yupay->createCharge(['amount' => 50000, 'method' => 'qris'], 'order-1001');
  *   echo $charge['payment_no'];
  *
@@ -35,7 +35,7 @@ class Yupay
         }
 
         $this->apiKey  = $apiKey;
-        $this->baseUrl = rtrim($options['base_url'] ?? 'https://app.yupay.id/api/v1', '/');
+        $this->baseUrl = rtrim($options['base_url'] ?? 'https://yupay.id/api/v1', '/');
         $this->timeout = (int) ($options['timeout'] ?? 30);
     }
 

@@ -2,6 +2,8 @@
 
 Official PHP client for the [Yupay merchant API](../../docs/merchant). Zero dependencies (uses `ext-curl`), PHP 8.1+.
 
+Website & docs: [yupay.id](https://yupay.id) · [Dashboard](https://app.yupay.id) · [API reference](https://yupay.id/docs)
+
 ## Install
 
 ```bash
@@ -74,4 +76,13 @@ http_response_code(200);
 echo 'ok';
 ```
 
+> **Test your handler** without real payments: in the dashboard (**Developer → Webhooks**) use **Kirim test** or **Simulasi** to send a signed event to this endpoint, then check the **delivery log** — it shows your endpoint's response body, so a failed `constructEvent()` (HTTP 400) is easy to spot. See [webhooks docs](../../docs/merchant/webhooks.md#test--simulate).
+
 See [`examples/`](examples) for a full charge flow and a webhook endpoint.
+
+## Links
+
+- Website: [yupay.id](https://yupay.id)
+- Dashboard: [app.yupay.id](https://app.yupay.id)
+- Documentation: [yupay.id/docs](https://yupay.id/docs)
+- Support: [support@yupay.id](mailto:support@yupay.id)
